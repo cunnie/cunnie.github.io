@@ -1,7 +1,7 @@
 ---
 title: "How to Lock Your Bike Overnight in San Francisco for Years"
 date: 2020-08-15T17:30:26-07:00
-draft: true
+draft: false
 tags: ["theft", "bicycles"]
 ---
 
