@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Theft on Brian Cunnie&#39;s Technical Blog</title>
+    <link>https://blog.nono.io/tags/theft/</link>
+    <description>Recent content in Theft on Brian Cunnie&#39;s Technical Blog</description>
+    <image>
+      <title>Brian Cunnie&#39;s Technical Blog</title>
+      <url>https://nono.io/images/brian_cunnie_profile.jpg</url>
+      <link>https://nono.io/images/brian_cunnie_profile.jpg</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 15 Aug 2020 17:30:26 -0700</lastBuildDate>
+    <atom:link href="https://blog.nono.io/tags/theft/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How to Lock Your Bike Overnight in San Francisco for Years</title>
+      <link>https://blog.nono.io/post/bike_lock/</link>
+      <pubDate>Sat, 15 Aug 2020 17:30:26 -0700</pubDate>
+      <guid>https://blog.nono.io/post/bike_lock/</guid>
+      <description>&lt;p&gt;&lt;em&gt;[Author&amp;rsquo;s note: this post, originally on Medium, languished for years before I
+realized that Medium wasn&amp;rsquo;t allowing the search engines to index my posts.
+Medium sucks.]&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt; Locks. You’ll need at least &lt;strong&gt;two really good locks&lt;/strong&gt;. You can
+protect your frame and wheels, but be prepared to lose the “strippable” items
+such as brakes, shifters, seats, and handlebars (though this can be mitigated
+with special screws or magnetic balls). You’re probably better off with an
+inexpensive bike rental service such as NYC’s &lt;a href=&#34;https://www.citibikenyc.com/&#34;&gt;Citi
+Bike&lt;/a&gt; or San Francisco’s &lt;a href=&#34;https://lyftbikes.com/pricing&#34;&gt;Lyft
+bikes&lt;/a&gt;, which cost ~$17/month.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
